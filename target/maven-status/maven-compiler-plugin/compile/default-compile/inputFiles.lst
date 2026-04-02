@@ -1,0 +1,10 @@
+C:\Users\Joao\Desktop\cadastro-alunos\src\main\java\br\com\senai\cadastroalunos\CadastroAlunosApplication.java
+C:\Users\Joao\Desktop\cadastro-alunos\src\main\java\br\com\senai\cadastroalunos\config\CorsConfig.java
+C:\Users\Joao\Desktop\cadastro-alunos\src\main\java\br\com\senai\cadastroalunos\config\RestTemplateConfig.java
+C:\Users\Joao\Desktop\cadastro-alunos\src\main\java\br\com\senai\cadastroalunos\controller\AlunoController.java
+C:\Users\Joao\Desktop\cadastro-alunos\src\main\java\br\com\senai\cadastroalunos\exception\GlobalExceptionHandler.java
+C:\Users\Joao\Desktop\cadastro-alunos\src\main\java\br\com\senai\cadastroalunos\model\Aluno.java
+C:\Users\Joao\Desktop\cadastro-alunos\src\main\java\br\com\senai\cadastroalunos\model\Professor.java
+C:\Users\Joao\Desktop\cadastro-alunos\src\main\java\br\com\senai\cadastroalunos\repository\AlunoRepository.java
+C:\Users\Joao\Desktop\cadastro-alunos\src\main\java\br\com\senai\cadastroalunos\repository\ProfessorRepository.java
+C:\Users\Joao\Desktop\cadastro-alunos\src\main\java\br\com\senai\cadastroalunos\service\AlunoService.java
